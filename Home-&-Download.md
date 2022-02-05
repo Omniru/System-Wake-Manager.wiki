@@ -1,6 +1,11 @@
 Download the program here: [Download](https://github.com/Omniru/System-Wake-Manager/blob/master/System.Wake.Manager.exe?raw=true)
 
 
-![System Wake Manager](http://oi63.tinypic.com/2mwt7at.jpg)
+![System Wake Manager](https://i.imgur.com/5OoRfal.png)
 
-![](http://oi63.tinypic.com/28wl3sh.jpg)
+
+----------------------------------------------------------
+
+Contribution thanks to:
+
+[yousifpatti](https://github.com/yousifpatti)
